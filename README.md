@@ -1,5 +1,5 @@
 # 💫 About Me:
-java, outsystems, I am  a programmer and a final year student
+java, AWS, AI/ML and Backend I am  a programmer and a B.Tech graduate
 
 
 ## 🌐 Socials:
